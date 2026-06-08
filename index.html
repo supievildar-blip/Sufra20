@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sufra — Ресторан высокой кухни в Алматы | Где встречаются традиции</title>
+  <meta name="description" content="Sufra — изысканный гастрономический ресторан в Алматы. Европейская классика, казахская, русская и азиатская кухни в авторском прочтении. Фирменный лагман ручной тяги.">
+  <meta name="keywords" content="Sufra, Суфра, ресторан Алматы, лагман Алматы, бешбармак Алматы, доставка еды Алматы, европейская кухня Алматы">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav id="mainNav">
+      <a href="#top" class="nav-logo">SUFRA</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#lagman">Лагман</a></li>
+        <li><a href="#booking">Доставка</a></li>
+        <li><a href="#booking" class="nav-cta">Забронировать</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span></span>Гастрономическое пространство<span></span></p>
+      <h1 class="hero-title">
+        Sufra
+        <em>Где встречаются традиции</em>
+      </h1>
+      <p class="hero-sub">Изысканная европейская кухня, богатые вкусы Казахстана, России и Азии — всё под одной крышей. Каждое блюдо — это история.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">Смотреть меню</a>
+        <a href="#booking" class="btn-outline">Забронировать столик</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      Прокрутите
+    </div>
+  </section>
+
+  <!-- Concept Strip -->
+  <div class="concept-strip">
+    <div class="concept-item">
+      <span class="concept-icon">🌿</span>
+      <h4>Европейская классика</h4>
+      <p>Современная подача</p>
+    </div>
+    <div class="concept-item">
+      <span class="concept-icon">🍲</span>
+      <h4>Казахская кухня</h4>
+      <p>Аутентичные рецепты</p>
+    </div>
+    <div class="concept-item">
+      <span class="concept-icon">🥘</span>
+      <h4>Русские традиции</h4>
+      <p>В авторском прочтении</p>
+    </div>
+    <div class="concept-item">
+      <span class="concept-icon">🔥</span>
+      <h4>Азиатские хиты</h4>
+      <p>Дух Востока</p>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <p class="section-eyebrow reveal">История заведения</p>
+      <h2 class="section-title reveal reveal-delay-1">Суфра — <em>это стол</em>,<br>за которым объединяются</h2>
+      <div class="divider reveal reveal-delay-2"></div>
+      <p class="reveal reveal-delay-2">В восточных традициях <strong>Sufra</strong> — это скатерть, которую расстилают для дорогих гостей. Это символ гостеприимства, тепла и щедрости, которые мы вкладываем в каждое блюдо.</p>
+      <p class="reveal reveal-delay-3">Наши шеф-повара соединяют кулинарные традиции разных народов, создавая меню, где <strong>лагман ручной работы</strong> соседствует с классическим ризотто, а бешбармак — с изысканными тартарами.</p>
+      <p class="reveal reveal-delay-4">Мы убеждены: настоящая еда не знает границ. Она объединяет, согревает и оставляет воспоминания.</p>
+    </div>
+    <div class="about-visual reveal reveal-delay-2">
+      <div class="about-img-frame large">
+        <img src="assets/restaurant_interior.png" alt="Интерьер Sufra Restaurant в Алматы" class="about-img">
+      </div>
+      <div class="about-img-frame small">
+        <img src="assets/signature_dish.png" alt="Фирменное блюдо ресторана Sufra" class="about-img">
+      </div>
+      <div class="gold-badge">
+        <span>10+</span>
+        <span>Лет опыта</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu-section" id="menu">
+    <div class="menu-header">
+      <div>
+        <p class="section-eyebrow reveal">Основное меню</p>
+        <h2 class="section-title reveal reveal-delay-1">Звёзды <em>нашей кухни</em></h2>
+      </div>
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-filter="all" onclick="filterMenu('all', this)">Все</button>
+        <button class="menu-tab" data-filter="europe" onclick="filterMenu('europe', this)">Европа</button>
+        <button class="menu-tab" data-filter="kazakh" onclick="filterMenu('kazakh', this)">Казахская</button>
+        <button class="menu-tab" data-filter="russian" onclick="filterMenu('russian', this)">Русская</button>
+        <button class="menu-tab" data-filter="asia" onclick="filterMenu('asia', this)">Азия</button>
+      </div>
+    </div>
+    <div class="menu-grid" id="menuGrid">
+      <div class="menu-card reveal" data-category="europe">
+        <div class="card-tag">🇪🇺 Европейская классика</div>
+        <div class="card-title">Ризотто с белыми грибами</div>
+        <div class="card-desc">Кремовое ризотто Арборио с ароматными белыми грибами, пармезаном выдержки 24 месяца и трюфельным маслом. Подаётся al dente.</div>
+        <div class="card-footer">
+          <span class="card-price">3 200 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Ризотто с грибами')">Заказать →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal reveal-delay-1" data-category="europe">
+        <div class="card-tag">🥩 Европейская классика</div>
+        <div class="card-title">Стейк Рибай на углях</div>
+        <div class="card-desc">Мраморная говядина зернового откорма, обжаренная на живом огне. Подаётся с картофелем конфи и соусом из красного вина.</div>
+        <div class="card-footer">
+          <span class="card-price">8 500 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Стейк Рибай')">Заказать →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal reveal-delay-2" data-category="kazakh">
+        <div class="card-tag">🇰🇿 Казахская кухня</div>
+        <div class="card-title">Бешбармак по-авторски</div>
+        <div class="card-desc">Томлёная баранина, тающая во рту, с домашними широкими пластами теста, луком-конфитюром и насыщенной сорпой в отдельной пиале.</div>
+        <div class="card-footer">
+          <span class="card-price">4 800 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Бешбармак по-авторски')">Заказать →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal reveal-delay-1" data-category="russian">
+        <div class="card-tag">🇷🇺 Русские традиции</div>
+        <div class="card-title">Пельмени ручной лепки</div>
+        <div class="card-desc">Тесто на яйцах, начинка из трёх видов мяса по домашнему рецепту. Подаются со сметаной, топлёным маслом и свежим укропом.</div>
+        <div class="card-footer">
+          <span class="card-price">2 400 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Пельмени ручной лепки')">Заказать →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal reveal-delay-2" data-category="asia">
+        <div class="card-tag">🌏 Азиатские хиты</div>
+        <div class="card-title">Димсамы с уткой и трюфелем</div>
+        <div class="card-desc">Нежные пропаренные пельмени из рисового теста с начинкой из конфи утки и чёрного трюфеля. Соус из сезамового масла и имбиря.</div>
+        <div class="card-footer">
+          <span class="card-price">3 600 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Димсамы с уткой')">Заказать →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal reveal-delay-3" data-category="asia">
+        <div class="card-tag">🌏 Азиатские хиты</div>
+        <div class="card-title">Том Ям с морепродуктами</div>
+        <div class="card-desc">Огненный кисло-острый бульон на галангале и лемонграссе с тигровыми креветками, кольцами кальмара и мидиями в половинке.</div>
+        <div class="card-footer">
+          <span class="card-price">3 900 ₸</span>
+          <a href="#booking" class="card-order" onclick="setBookingPreferences('Столик + Том Ям')">Заказать →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Lagman Section -->
+  <section class="lagman-section" id="lagman">
+    <div class="lagman-header">
+      <div>
+        <div class="lagman-badge reveal">Королевство лагмана</div>
+        <h2 class="section-title reveal reveal-delay-1">Искусство <em>ручной тяги</em></h2>
+        <div class="divider reveal reveal-delay-2"></div>
+        <p class="lagman-desc reveal reveal-delay-2">Тесто тянется вручную — нить за нитью, раз за разом. Это не просто блюдо: это медитация мастера, которая длится часами ради нескольких минут вашего наслаждения. Каждая лапша уникальна. Ни одна машина этого не повторит.</p>
+      </div>
+      <div class="lagman-stat reveal">
+        <div class="big-num">6</div>
+        <p>авторских вариаций<br>лагмана от шефа</p>
+      </div>
+    </div>
+
+    <!-- Exploded View Showcase -->
+    <div class="lagman-explorer reveal">
+      <div class="explorer-visual">
+        <div class="diagram-wrapper">
+          <img src="assets/lagman_exploded.jpg" alt="Анатомия лагмана Sufra" class="exploded-img">
+          
+          <!-- Hotspots matching the ingredients vertically -->
+          <div class="hotspot" style="top: 8%;" data-ingredient="tomatoes" title="Томаты"></div>
+          <div class="hotspot" style="top: 17%;" data-ingredient="onion" title="Лук"></div>
+          <div class="hotspot" style="top: 25%;" data-ingredient="green-pepper" title="Зелёный перец"></div>
+          <div class="hotspot" style="top: 33%;" data-ingredient="red-pepper" title="Красный перец"></div>
+          <div class="hotspot" style="top: 41%;" data-ingredient="celery" title="Сельдерей"></div>
+          <div class="hotspot" style="top: 50%;" data-ingredient="cabbage" title="Пекинская капуста"></div>
+          <div class="hotspot" style="top: 59%;" data-ingredient="beef" title="Говядина"></div>
+          <div class="hotspot" style="top: 69%;" data-ingredient="noodles" title="Тянутая лапша"></div>
+          <div class="hotspot" style="top: 82%;" data-ingredient="guiru" title="Готовый Гуйру Лагман"></div>
+        </div>
+        <span class="explorer-hint">Наведите на ингредиенты, чтобы узнать секрет вкуса</span>
+      </div>
+
+      <div class="explorer-details">
+        <div class="ingredient-card active" id="details-default">
+          <span class="ingredient-icon">🍜</span>
+          <h3>Анатомия нашего Лагмана</h3>
+          <p>Справа представлена послойная структура легендарного лагмана от нашего шеф-повара. Каждый ингредиент вносит свой вклад в гармонию вкуса.</p>
+          <p class="sub-hint">Наведите курсор на точки на схеме или выберите элемент в меню ниже, чтобы исследовать подробнее.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-tomatoes">
+          <span class="ingredient-icon">🍅</span>
+          <h3>Спелые Томаты</h3>
+          <p>Основа густого соуса. Мы увариваем спелые грунтовые томаты с чесноком и специями, чтобы получить глубокий кисло-сладкий вкус, пропитывающий лапшу.</p>
+        </div>
+        
+        <div class="ingredient-card" id="details-onion">
+          <span class="ingredient-icon">🧅</span>
+          <h3>Репчатый Лук</h3>
+          <p>Обжаривается на раскаленном воке за считанные секунды. Он карамелизуется снаружи, оставаясь сочным и сладковатым внутри.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-green-pepper">
+          <span class="ingredient-icon">🫑</span>
+          <h3>Зеленый полугорький перец</h3>
+          <p>Дает легкую, пикантную остроту без лишней жгучести и придает соусу свежий аромат весенней зелени.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-red-pepper">
+          <span class="ingredient-icon">🌶️</span>
+          <h3>Красный полугорький перец</h3>
+          <p>Добавляет блюду сладковатые перечные нотки и яркий контрастный цвет. Источник витаминов и сочности.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-celery">
+          <span class="ingredient-icon">🌿</span>
+          <h3>Свежий Сельдерей</h3>
+          <p>Особый секрет хрустящей текстуры. Мы нарезаем стебли тонкими ломтиками. Его пряный вкус идеально связывает мясо и соус.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-cabbage">
+          <span class="ingredient-icon">🥬</span>
+          <h3>Пекинская капуста</h3>
+          <p>Нежные листья быстро тушатся в соусе, впитывая все соки и придавая лагману традиционную азиатскую текстуру.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-beef">
+          <span class="ingredient-icon">🥩</span>
+          <h3>Отборная Говядина</h3>
+          <p>Мы используем только нежное мясо зернового откорма. Быстрая обжарка на воке «запечатывает» сок внутри каждого мясного кубика.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-noodles">
+          <span class="ingredient-icon">🍝</span>
+          <h3>Тянутая вручную лапша</h3>
+          <p>Главная гордость. Лапша раскатывается и вытягивается вручную непосредственно перед варкой, благодаря чему получается упругой и идеально держит соус.</p>
+        </div>
+
+        <div class="ingredient-card" id="details-guiru">
+          <span class="ingredient-icon">🍲</span>
+          <h3>Гуйру лагман</h3>
+          <p>Шедевр в вашей тарелке. Все слои объединяются на огне вока в густой соус с обилием сочного мяса, хрустящих овощей и эластичной лапши.</p>
+        </div>
+
+        <!-- Mini Selector Tabs -->
+        <div class="explorer-selector">
+          <button class="selector-btn active" onclick="showIngredient('default')">Обзор</button>
+          <button class="selector-btn" onclick="showIngredient('tomatoes')">Томаты</button>
+          <button class="selector-btn" onclick="showIngredient('onion')">Лук</button>
+          <button class="selector-btn" onclick="showIngredient('green-pepper')">Зеленый перец</button>
+          <button class="selector-btn" onclick="showIngredient('red-pepper')">Красный перец</button>
+          <button class="selector-btn" onclick="showIngredient('celery')">Сельдерей</button>
+          <button class="selector-btn" onclick="showIngredient('cabbage')">Капуста</button>
+          <button class="selector-btn" onclick="showIngredient('beef')">Говядина</button>
+          <button class="selector-btn" onclick="showIngredient('noodles')">Лапша</button>
+          <button class="selector-btn" onclick="showIngredient('guiru')">Гуйру</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lagman Grid -->
+    <div class="lagman-grid">
+      <div class="lagman-card featured reveal">
+        <div class="chef-note">★ Рекомендация шефа</div>
+        <div class="lcard-num">01</div>
+        <div class="lcard-title">Хау-хау лагман</div>
+        <div class="lcard-subtitle">Эксклюзивное предложение сезона</div>
+        <div class="lcard-desc">Наш самый сложный и изысканный лагман. Томлёный в пяти специях бульон, тянутая вручную лапша трёх толщин, маринованные 12 часов ломтики вырезки, хрустящие овощи аль-денте, яйцо пашот и секретный соус от шефа — создающий вкус, который невозможно описать словами.</div>
+        <div class="lcard-price">4 200 ₸</div>
+      </div>
+      <div class="lagman-card reveal reveal-delay-1">
+        <div class="lcard-num">06</div>
+        <div class="lcard-title">Лагман с бараньими рёбрышками</div>
+        <div class="lcard-subtitle">Самое сытное и богатое блюдо</div>
+        <div class="lcard-desc">Авторский лагман с томлёными бараньими рёбрышками, которые тают во рту, подаётся с овощами аль-денте и домашней лапшой ручной работы в насыщенном соусе.</div>
+        <div class="lcard-price">5 400 ₸</div>
+      </div>
+      <div class="lagman-card reveal">
+        <div class="lcard-num">02</div>
+        <div class="lcard-title">Гуйру лагман</div>
+        <div class="lcard-subtitle">Мастерство ручной тяги</div>
+        <div class="lcard-desc">Классический вариант с сочной говядиной, сезонными овощами и насыщенным бульоном. Лапша тянется вручную прямо перед подачей — шёлковая и нежная.</div>
+        <div class="lcard-price">3 200 ₸</div>
+      </div>
+      <div class="lagman-card reveal reveal-delay-1">
+        <div class="lcard-num">03</div>
+        <div class="lcard-title">Суйру лагман</div>
+        <div class="lcard-subtitle">Насыщенный бульон</div>
+        <div class="lcard-desc">Бульонная версия с более жидким и ароматным соусом. Идеален для тех, кто ценит глубину вкуса. Лапша ручной тяги впитывает каждую ноту бульона.</div>
+        <div class="lcard-price">3 000 ₸</div>
+      </div>
+      <div class="lagman-card reveal reveal-delay-2">
+        <div class="lcard-num">04</div>
+        <div class="lcard-title">Гуйру цомян</div>
+        <div class="lcard-subtitle">Техника обжарки на раскалённом воке</div>
+        <div class="lcard-desc">Жареная версия гуйру: лапша и начинка обжариваются на огне вока при 300°C за 90 секунд. Дымный аромат и хрустящая текстура — это невозможно подделать.</div>
+        <div class="lcard-price">3 400 ₸</div>
+      </div>
+      <div class="lagman-card reveal reveal-delay-3">
+        <div class="lcard-num">05</div>
+        <div class="lcard-title">Суйру цомян</div>
+        <div class="lcard-subtitle">Акцент на технике обжарки</div>
+        <div class="lcard-desc">Жареная версия суйру: насыщенный соус карамелизуется при обжарке, создавая невероятную глубину вкуса. Сочетание мягкой лапши и хрустящих овощей.</div>
+        <div class="lcard-price">3 200 ₸</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking and Contact Section -->
+  <section class="booking-section" id="booking">
+    <div class="booking-info">
+      <p class="section-eyebrow reveal">Связаться с нами</p>
+      <h2 class="section-title reveal reveal-delay-1">Бронь стола<br>и <em>доставка</em></h2>
+      <div class="divider reveal reveal-delay-2"></div>
+      <p class="reveal reveal-delay-2">Забронируйте столик заранее или закажите доставку любимых блюд домой. Мы работаем ежедневно и рады каждому гостю.</p>
+      <div class="contact-links reveal reveal-delay-3">
+        <a href="tel:+77001234567" class="contact-link">
+          <span class="ci">📞</span><span>+7 700 123 45 67</span>
+        </a>
+        <a href="https://wa.me/77001234567" class="contact-link" target="_blank" rel="noopener">
+          <span class="ci">💬</span><span>WhatsApp: написать сейчас</span>
+        </a>
+        <a href="https://t.me/sufra_restaurant" class="contact-link" target="_blank" rel="noopener">
+          <span class="ci">✈️</span><span>Telegram: @sufra_restaurant</span>
+        </a>
+        <a href="mailto:hello@sufra.kz" class="contact-link">
+          <span class="ci">✉️</span><span>hello@sufra.kz</span>
+        </a>
+      </div>
+      <div class="hours-grid reveal reveal-delay-4">
+        <div class="hours-box">
+          <div class="day">Пн–Пт</div>
+          <div class="time">12:00 — 23:00</div>
+        </div>
+        <div class="hours-box">
+          <div class="day">Сб–Вс</div>
+          <div class="time">11:00 — 00:00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Form Card -->
+    <div class="booking-card-wrapper reveal reveal-delay-2">
+      <div class="booking-form" id="bookingFormContainer">
+        <h3>Забронировать столик</h3>
+        <p class="form-sub">Мы свяжемся с вами для подтверждения</p>
+        
+        <form id="restaurantBookingForm" onsubmit="handleBookingSubmit(event)">
+          <div class="form-group">
+            <label for="bookName">Ваше имя</label>
+            <input type="text" id="bookName" placeholder="Как к вам обращаться?" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookPhone">Телефон</label>
+              <input type="tel" id="bookPhone" placeholder="+7 (700) 123-45-67" required>
+            </div>
+            <div class="form-group">
+              <label for="bookGuests">Количество гостей</label>
+              <select id="bookGuests">
+                <option value="1">1 гость</option>
+                <option value="2">2 гостя</option>
+                <option value="3-4" selected>3–4 гостя</option>
+                <option value="5-6">5–6 гостей</option>
+                <option value="7-10">7–10 гостей</option>
+                <option value="10+">Больше 10</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bookDate">Дата</label>
+              <input type="date" id="bookDate" required>
+            </div>
+            <div class="form-group">
+              <label for="bookTime">Время</label>
+              <select id="bookTime">
+                <option value="12:00">12:00</option>
+                <option value="13:00">13:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="17:00">17:00</option>
+                <option value="18:00">18:00</option>
+                <option value="19:00">19:00</option>
+                <option value="20:00" selected>20:00</option>
+                <option value="21:00">21:00</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="bookNotes">Пожелания</label>
+            <textarea id="bookNotes" rows="3" placeholder="Особые пожелания, аллергии, повод..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;margin-top:0.5rem">
+            Подтвердить бронирование
+          </button>
+          <p class="form-policy">
+            Нажимая кнопку, вы соглашаетесь с обработкой персональных данных
+          </p>
+        </form>
+      </div>
+
+      <!-- Success Screen (hidden by default) -->
+      <div class="booking-success" id="bookingSuccessScreen">
+        <div class="success-icon">✓</div>
+        <h3>Столик забронирован!</h3>
+        <p class="success-intro">Спасибо, <span id="successClientName">гость</span>! Мы отправили заявку хостес.</p>
+        <div class="success-details">
+          <div class="detail-item"><strong>Дата:</strong> <span id="successDate">-</span></div>
+          <div class="detail-item"><strong>Время:</strong> <span id="successTime">-</span></div>
+          <div class="detail-item"><strong>Гости:</strong> <span id="successGuests">-</span></div>
+        </div>
+        <p class="success-outro">Мы перезвоним вам в течение 10 минут на номер <span id="successPhone">-</span> для подтверждения брони.</p>
+        <button class="btn-outline" onclick="resetBookingForm()">Забронировать еще раз</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Styled Map Section -->
+  <div class="map-section">
+    <div class="map-overlay"></div>
+    <div class="map-pin">
+      <span class="pin-icon">📍</span>
+      <h4>Sufra Restaurant</h4>
+      <p>Алматы, ул. Достык 85 · 2 этаж</p>
+      <a href="https://2gis.kz" target="_blank" rel="noopener" class="map-route-btn">Проложить маршрут в 2ГИС</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo">SUFRA</span>
+        <p>Гастрономическое пространство, где встречаются лучшие традиции Востока, Азии и Европы. С заботой о каждом госте.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Меню</h5>
+        <ul>
+          <li><a href="#menu">Европейская классика</a></li>
+          <li><a href="#menu">Казахская кухня</a></li>
+          <li><a href="#menu">Русские традиции</a></li>
+          <li><a href="#menu">Азиатские хиты</a></li>
+          <li><a href="#lagman">Королевство лагмана</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Сервис</h5>
+        <ul>
+          <li><a href="#booking">Бронирование</a></li>
+          <li><a href="#booking">Доставка</a></li>
+          <li><a href="#">Банкеты</a></li>
+          <li><a href="#">Корпоративы</a></li>
+          <li><a href="#">Подарочные сертификаты</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Контакты</h5>
+        <ul>
+          <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+          <li><a href="https://wa.me/77001234567" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">2ГИС</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sufra Restaurant · Алматы</span>
+      <div class="social-links">
+        <a href="#" class="social-link" title="Instagram">in</a>
+        <a href="#" class="social-link" title="Telegram">tg</a>
+        <a href="#" class="social-link" title="WhatsApp">wa</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call/Chat Action Buttons -->
+  <div class="float-cta">
+    <a href="tel:+77001234567" class="fcta-btn" title="Позвонить">📞</a>
+    <a href="https://wa.me/77001234567" class="fcta-btn green" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
